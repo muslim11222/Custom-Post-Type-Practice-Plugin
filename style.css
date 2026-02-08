@@ -1,0 +1,36 @@
+.my-cpt-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.my-cpt-item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    width: calc(33.333% - 20px);
+    box-sizing: border-box;
+    border-radius: 8px;
+    background: #f9f9f9;
+    transition: transform 0.3s;
+}
+
+.my-cpt-item:hover {
+    transform: translateY(-5px);
+}
+
+.my-cpt-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.my-cpt-item h3 {
+    margin: 10px 0;
+}
+
+.my-cpt-content {
+    font-size: 14px;
+    color: #333;
+}
